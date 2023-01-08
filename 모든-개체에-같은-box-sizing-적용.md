@@ -1,7 +1,3 @@
-## css
-
-모든 개체에 같은 box-sizing 적용
-
 ```css
 html,
 body { width: 100vw; height: 100vh; margin: 0; padding: 0;
