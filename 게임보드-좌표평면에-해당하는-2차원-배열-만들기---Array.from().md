@@ -6,16 +6,18 @@ class Board {
         this.grid = this.getEmpthBoard();
     }
 
-    getEmpthBoard() {
+    getEmptyBoard() {
         return Array.from (
             {length: ROWS}, () => Array(COLS).fill(0)
         );
     }
 }
+
+let board = new Board();
+board.reset();
+console.table(board.getEmptyBoard());
 ```
-
-![image](https://user-images.githubusercontent.com/8787919/212527685-47760a07-290f-47a8-86a8-96d486fe10e5.png)
-
+![image](https://user-images.githubusercontent.com/8787919/212528337-30992a94-f1bd-43e2-b37b-4ce38fedc996.png)
 
 Array.from ( arrayLike )
 
