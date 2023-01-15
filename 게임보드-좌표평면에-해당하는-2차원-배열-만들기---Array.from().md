@@ -3,7 +3,7 @@ class Board {
 
     // Reset the Board when starting a new game
     reset() {
-        this.grid = this.getEmpthBoard();
+        this.grid = this.getEmptyBoard();
     }
 
     getEmptyBoard() {
